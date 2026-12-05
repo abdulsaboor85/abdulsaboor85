@@ -8,7 +8,7 @@
 <rect width="1000" height="302" rx="18" fill="url(#dotstriage)"/>
 <rect width="1000" height="302" rx="18" fill="url(#glowtriage)"/>
 <rect x=".5" y=".5" width="999" height="301" rx="18" fill="none" stroke="#24406a"/>
-<text x="32" y="52" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="25" font-weight="700" fill="#eaf1fb">How I work on an alert</text>
+<text x="32" y="52" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="25" font-weight="700" fill="#eaf1fb">How I work an alert</text>
 <text x="32" y="78" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#8ea4c2">The steps I follow for every alert in my labs.</text>
 <path d="M160.3,155.0 C184.3,155.0 166.3,155.0 190.3,155.0" fill="none" stroke="#24406a" stroke-width="2"/>
 <path d="M160.3,155.0 C184.3,155.0 166.3,155.0 190.3,155.0" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
