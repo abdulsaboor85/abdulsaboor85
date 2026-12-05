@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="130" viewBox="0 0 1000 130">
+  <rect width="1000" height="130" rx="14" fill="#0a0f1a"/>
+  <rect x="0.5" y="0.5" width="999" height="129" rx="14" fill="none" stroke="#1f3b5c"/>
+  <g stroke="#1f3b5c">
+    <line x1="200" y1="28" x2="200" y2="102"/>
+    <line x1="400" y1="28" x2="400" y2="102"/>
+    <line x1="600" y1="28" x2="600" y2="102"/>
+    <line x1="800" y1="28" x2="800" y2="102"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="100" y="68" font-size="40" font-weight="700" fill="#e2f4ff">83</text>
+    <text x="100" y="96" font-size="14" fill="#94a3b8">IPs hit my honeypot</text>
+
+    <text x="300" y="68" font-size="40" font-weight="700" fill="#e2f4ff">152</text>
+    <text x="300" y="96" font-size="14" fill="#94a3b8">connections in one week</text>
+
+    <text x="500" y="68" font-size="40" font-weight="700" fill="#e2f4ff">2 sec</text>
+    <text x="500" y="96" font-size="14" fill="#94a3b8">alert to n8n workflow</text>
+
+    <text x="700" y="68" font-size="40" font-weight="700" fill="#e2f4ff">4m 26s</text>
+    <text x="700" y="96" font-size="14" fill="#94a3b8">to trace a cryptominer</text>
+
+    <text x="900" y="68" font-size="40" font-weight="700" fill="#e2f4ff">7</text>
+    <text x="900" y="96" font-size="14" fill="#94a3b8">ATT&amp;CK techniques mapped</text>
+  </g>
+</svg>
