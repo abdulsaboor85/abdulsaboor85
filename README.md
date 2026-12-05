@@ -14,11 +14,7 @@
   <img src="assets/numbers.svg" width="100%" alt="83 attacker IPs, 152 connections, 2 second workflow, 4m 26s to trace a cryptominer, 7 ATT&CK techniques">
 </p>
 
-I am a final year BSCS student at CUST Islamabad, and I want to work as a SOC analyst. I learn by building a lab, attacking it, and fixing what breaks. Below you can see how I think and what I built, with real numbers from my own labs. I did two security internships (NLC and Tech Hierarchy), and NLC gave me a Letter of Appreciation.
-
-<p align="center">
-  <img src="assets/h-alert.svg" width="100%" alt="How I think">
-</p>
+I am a final year BSCS student at CUST Islamabad, and I want to work as a SOC analyst. I learn by building a lab, attacking it, and fixing what breaks. Below you can see what I built, with real numbers from my own labs. I did two security internships (NLC and Tech Hierarchy), and NLC gave me a Letter of Appreciation.
 
 <p align="center">
   <img src="assets/triage.svg" width="100%" alt="How I work an alert: read the log, check the IP, check the file hash, decide, close the case">
@@ -82,10 +78,6 @@ I am a final year BSCS student at CUST Islamabad, and I want to work as a SOC an
 [See the lab](https://github.com/abdulsaboor85/SOC-Journey/tree/main/IAM)
 
 <p align="center">
-  <img src="assets/h-more.svg" width="100%" alt="More labs">
-</p>
-
-<p align="center">
   <img src="assets/sysmon.svg" width="100%" alt="Wazuh and Sysmon lab with rule 100010 chained to Sysmon rule 61613">
 </p>
 
@@ -123,7 +115,7 @@ I am a final year BSCS student at CUST Islamabad, and I want to work as a SOC an
 - Built an IAM lab, a Wazuh and Sysmon lab, a Mini SOAR and a GoPhish test, each with a report mapped to MITRE ATT&CK
 - Wrote 3 custom Snort rules and checked indicators with VirusTotal, AbuseIPDB and Shodan
 - Ran a penetration test with Nmap and Metasploit, and found 3 critical issues (CVSS 9.8)
-- Presented the IAM lab to the Director, and received a Letter of Appreciation
+- Presented the IAM lab and received a Letter of Appreciation
 
 </details>
 
