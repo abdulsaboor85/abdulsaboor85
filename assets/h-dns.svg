@@ -3,6 +3,6 @@
 <rect width="1000" height="84" rx="14" fill="url(#hg)"/>
 <rect x=".5" y=".5" width="999" height="83" rx="14" fill="none" stroke="#24406a"/>
 <rect x="0" y="18" width="5" height="48" rx="2.5" fill="#fbbf24"/>
-<text x="34" y="40" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="27" font-weight="700" fill="#eaf1fb">A rule that failed, and the fix</text>
-<text x="34" y="64" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#8ea4c2">Safe company network lab with DNS filtering and Wazuh.</text>
+<text x="34" y="40" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="27" font-weight="700" fill="#eaf1fb">Safe Company Network Lab</text>
+<text x="34" y="64" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#8ea4c2">Technitium DNS, Pi-hole and Wazuh on AWS. Includes the rule that failed and how I fixed it.</text>
 </svg>
