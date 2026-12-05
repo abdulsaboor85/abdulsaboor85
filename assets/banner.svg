@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1a"/>
+      <stop offset="1" stop-color="#10233a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1d3a5c" stroke-width="0.6" opacity="0.6"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.85" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1000" height="300" rx="14" fill="url(#bg)"/>
+  <rect width="1000" height="300" rx="14" fill="url(#grid)"/>
+  <rect width="1000" height="300" rx="14" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="999" height="299" rx="14" fill="none" stroke="#1f3b5c"/>
+
+  <text x="48" y="125" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#f1f5f9">Abdul Saboor</text>
+  <text x="50" y="166" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#22d3ee">Entry-level SOC Analyst</text>
+  <text x="50" y="198" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">Alert triage, detection rules, incident reports</text>
+  <text x="50" y="256" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#64748b">Rawalpindi, Pakistan  |  CUST Islamabad, final year</text>
+
+  <rect x="560" y="50" width="400" height="200" rx="10" fill="#060b14" stroke="#1f3b5c"/>
+  <circle cx="582" cy="70" r="5" fill="#ef4444"/>
+  <circle cx="600" cy="70" r="5" fill="#f59e0b"/>
+  <circle cx="618" cy="70" r="5" fill="#22c55e"/>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="13">
+    <text y="108" opacity="0">
+      <tspan x="582" fill="#64748b">10:42:07</tspan>
+      <tspan x="660" fill="#fbbf24">wazuh</tspan>
+      <tspan x="730" fill="#e2e8f0">level 10 alert</tspan>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.05;0.08;0.92;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+    <text y="132" opacity="0">
+      <tspan x="582" fill="#64748b">10:42:09</tspan>
+      <tspan x="660" fill="#fbbf24">n8n</tspan>
+      <tspan x="730" fill="#e2e8f0">abuseipdb, virustotal</tspan>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.20;0.23;0.92;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+    <text y="156" opacity="0">
+      <tspan x="582" fill="#64748b">10:42:09</tspan>
+      <tspan x="660" fill="#fbbf24">thehive</tspan>
+      <tspan x="730" fill="#e2e8f0">case opened</tspan>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.35;0.38;0.92;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+    <text y="180" opacity="0">
+      <tspan x="582" fill="#64748b">10:42:11</tspan>
+      <tspan x="660" fill="#fbbf24">verdict</tspan>
+      <tspan x="730" fill="#4ade80">true positive</tspan>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.50;0.53;0.92;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+    <text x="582" y="216" fill="#22d3ee">$</text>
+  </g>
+  <rect x="598" y="204" width="8" height="14" fill="#22d3ee">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
