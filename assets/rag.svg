@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="384" viewBox="0 0 1000 384" role="img">
+<defs>
+<linearGradient id="bgrag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08101e"/><stop offset="1" stop-color="#0f2140"/></linearGradient>
+<pattern id="dotsrag" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#2a4a78" opacity=".5"/></pattern>
+<radialGradient id="glowrag" cx=".9" cy=".1" r=".8"><stop offset="0" stop-color="#22d3ee" stop-opacity=".16"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1000" height="384" rx="18" fill="url(#bgrag)"/>
+<rect width="1000" height="384" rx="18" fill="url(#dotsrag)"/>
+<rect width="1000" height="384" rx="18" fill="url(#glowrag)"/>
+<rect x=".5" y=".5" width="999" height="383" rx="18" fill="none" stroke="#24406a"/>
+<text x="32" y="52" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="25" font-weight="700" fill="#eaf1fb">AI research paper assistant</text>
+<text x="32" y="78" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#8ea4c2">My final year project: ask questions and get answers from papers you upload.</text>
+<rect x="865" y="34" width="107" height="26" rx="13" fill="none" stroke="#24406a"/><text x="918" y="51" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,Menlo,monospace" font-size="12" fill="#8ea4c2">in progress</text>
+<path d="M192.8,155.0 C216.8,155.0 198.8,155.0 222.8,155.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M192.8,155.0 C216.8,155.0 198.8,155.0 222.8,155.0" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#22d3ee" transform="translate(222.8,155.0) rotate(0.0)"/>
+<path d="M387.6,155.0 C411.6,155.0 393.6,155.0 417.6,155.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M387.6,155.0 C411.6,155.0 393.6,155.0 417.6,155.0" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#22d3ee" transform="translate(417.6,155.0) rotate(0.0)"/>
+<path d="M582.4,155.0 C606.4,155.0 588.4,155.0 612.4,155.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M582.4,155.0 C606.4,155.0 588.4,155.0 612.4,155.0" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#a78bfa" transform="translate(612.4,155.0) rotate(0.0)"/>
+<path d="M694.8,204.0 C694.8,180.0 694.8,212.0 694.8,188.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M694.8,204.0 C694.8,180.0 694.8,212.0 694.8,188.0" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#fbbf24" transform="translate(694.8,188.0) rotate(-90.0)"/>
+<path d="M777.2,155.0 C801.2,155.0 783.2,155.0 807.2,155.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M777.2,155.0 C801.2,155.0 783.2,155.0 807.2,155.0" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#a78bfa" transform="translate(807.2,155.0) rotate(0.0)"/>
+<rect x="28.0" y="122.0" width="164.8" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="28.0" y="137.0" width="4" height="36" rx="2" fill="#22d3ee"/>
+<rect x="28.0" y="122.0" width="164.8" height="66" rx="11" fill="none" stroke="#22d3ee" stroke-width="2" opacity="1"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="1;0;0" keyTimes="0;0.1;1"/></rect>
+<text x="46.0" y="151.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Upload PDF</text>
+<text x="46.0" y="168.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">Flask web app</text>
+<rect x="222.8" y="122.0" width="164.8" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="222.8" y="137.0" width="4" height="36" rx="2" fill="#22d3ee"/>
+<rect x="222.8" y="122.0" width="164.8" height="66" rx="11" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.1455;0.1515;0.2515;1"/></rect>
+<text x="240.8" y="151.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">PyMuPDF</text>
+<text x="240.8" y="168.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">reads the text</text>
+<rect x="417.6" y="122.0" width="164.8" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="417.6" y="137.0" width="4" height="36" rx="2" fill="#a78bfa"/>
+<rect x="417.6" y="122.0" width="164.8" height="66" rx="11" fill="none" stroke="#a78bfa" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.2970;0.3030;0.4030;1"/></rect>
+<text x="435.6" y="151.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">LangChain</text>
+<text x="435.6" y="168.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">cuts it into chunks</text>
+<rect x="612.4" y="122.0" width="164.8" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="612.4" y="137.0" width="4" height="36" rx="2" fill="#a78bfa"/>
+<rect x="612.4" y="122.0" width="164.8" height="66" rx="11" fill="none" stroke="#a78bfa" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.6001;0.6061;0.7061;1"/></rect>
+<text x="630.4" y="151.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">ChromaDB</text>
+<text x="630.4" y="168.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">stores the chunks</text>
+<rect x="807.2" y="122.0" width="164.8" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="807.2" y="137.0" width="4" height="36" rx="2" fill="#34d399"/>
+<rect x="807.2" y="122.0" width="164.8" height="66" rx="11" fill="none" stroke="#34d399" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.7516;0.7576;0.8576;1"/></rect>
+<text x="825.2" y="151.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Gemini</text>
+<text x="825.2" y="168.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">writes the answer</text>
+<rect x="612.4" y="204.0" width="164.8" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="612.4" y="219.0" width="4" height="36" rx="2" fill="#fbbf24"/>
+<rect x="612.4" y="204.0" width="164.8" height="66" rx="11" fill="none" stroke="#fbbf24" stroke-width="2" opacity="1"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="1;0;0" keyTimes="0;0.1;1"/></rect>
+<text x="630.4" y="233.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Your question</text>
+<text x="630.4" y="250.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">finds the best chunks</text>
+<g opacity="0"><circle r="10" fill="#22d3ee" opacity=".22"/><circle r="4.5" fill="#22d3ee"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.0000;0.1515;1" path="M192.8,155.0 C216.8,155.0 198.8,155.0 222.8,155.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.0000;0.0040;0.1475;0.1515;1"/></g>
+<g opacity="0"><circle r="10" fill="#22d3ee" opacity=".22"/><circle r="4.5" fill="#22d3ee"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.1515;0.3030;1" path="M387.6,155.0 C411.6,155.0 393.6,155.0 417.6,155.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1515;0.1555;0.2990;0.3030;1"/></g>
+<g opacity="0"><circle r="10" fill="#a78bfa" opacity=".22"/><circle r="4.5" fill="#a78bfa"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.3030;0.4545;1" path="M582.4,155.0 C606.4,155.0 588.4,155.0 612.4,155.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3030;0.3070;0.4505;0.4545;1"/></g>
+<g opacity="0"><circle r="10" fill="#fbbf24" opacity=".22"/><circle r="4.5" fill="#fbbf24"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.4545;0.6061;1" path="M694.8,204.0 C694.8,180.0 694.8,212.0 694.8,188.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4545;0.4585;0.6021;0.6061;1"/></g>
+<g opacity="0"><circle r="10" fill="#a78bfa" opacity=".22"/><circle r="4.5" fill="#a78bfa"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.6061;0.7576;1" path="M777.2,155.0 C801.2,155.0 783.2,155.0 807.2,155.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6061;0.6101;0.7536;0.7576;1"/></g>
+<line x1="28" y1="286" x2="972" y2="286" stroke="#24406a"/>
+<circle cx="33" cy="306" r="3.5" fill="#22d3ee"/><text x="48" y="310" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#eaf1fb">Built with Flask, PyMuPDF, LangChain, ChromaDB and Google Gemini.</text>
+<circle cx="33" cy="333" r="3.5" fill="#a78bfa"/><text x="48" y="337" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#eaf1fb">I also added a local writing mentor that runs on Ollama.</text>
+</svg>

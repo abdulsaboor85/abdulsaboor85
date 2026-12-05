@@ -1,94 +1,145 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Abdul Saboor, entry-level SOC analyst" width="100%">
+  <img src="assets/header.svg" width="100%" alt="Abdul Saboor, entry-level SOC analyst">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdul-saboor-082866290/">LinkedIn</a> &nbsp;|&nbsp;
-  <a href="mailto:abdulsaboor12t@gmail.com">abdulsaboor12t@gmail.com</a> &nbsp;|&nbsp;
-  <a href="https://github.com/abdulsaboor85/SOC-Journey">SOC-Journey (all my labs)</a>
+  <a href="https://www.linkedin.com/in/abdul-saboor-082866290/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="mailto:abdulsaboor12t@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email"></a>
+  &nbsp;
+  <a href="https://github.com/abdulsaboor85/SOC-Journey"><img src="assets/btn-journey.svg" height="46" alt="SOC-Journey, all my labs"></a>
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" alt="Honeypot numbers" width="100%">
+  <img src="assets/numbers.svg" width="100%" alt="83 attacker IPs, 152 connections, 2 second workflow, 4m 26s to trace a cryptominer, 7 ATT&CK techniques">
 </p>
 
-## About me
+I am a final year BSCS student at CUST Islamabad, and I want to work as a SOC analyst. I learn by building a lab, attacking it, and fixing what breaks. Below you can see how I think and what I built, with real numbers from my own labs. I did two security internships (NLC and Tech Hierarchy), and NLC gave me a Letter of Appreciation.
 
-I am a final year BSCS student at CUST Islamabad, and I am looking for my first job as a SOC analyst.
+<p align="center">
+  <img src="assets/h-alert.svg" width="100%" alt="How I think">
+</p>
 
-Most of what I know, I learned by building labs and then breaking them. In Wazuh I have worked on brute force attacks, bad PowerShell and malware uploads. I check IPs and files in VirusTotal and AbuseIPDB, write my own detection rules, and write up cases in TheHive with MITRE ATT&CK.
+<p align="center">
+  <img src="assets/triage.svg" width="100%" alt="How I work an alert: read the log, check the IP, check the file hash, decide, close the case">
+</p>
 
-I did two security internships, at NLC and at Tech Hierarchy. NLC gave me a letter of appreciation.
+<p align="center">
+  <img src="assets/h-honeypot.svg" width="100%" alt="Catching real attackers">
+</p>
 
-## The honeypot
+<p align="center">
+  <img src="assets/honeypot.svg" width="100%" alt="Honeypot pipeline: Cowrie, Wazuh, n8n, AbuseIPDB, VirusTotal, TheHive, approval email">
+</p>
 
-I left a fake SSH server on the internet for one week. 83 IPs found it and connected 152 times. 6 of them got in using default passwords. 3 uploaded files, and VirusTotal flagged them 42/65, 36/62 and 46/64. I only looked at the hashes and never ran any file.
+- **Cowrie** is the fake SSH server. It looks real to an attacker and records every login try, command and uploaded file
+- **Wazuh** reads the Cowrie logs, and my custom rules raise an alert when an attacker logs in or uploads a file
+- **n8n** starts a workflow in 2 seconds for any alert at level 10 or higher
+- **AbuseIPDB and VirusTotal** score the attacker IP and the uploaded file
+- **TheHive** keeps the case, and an approval email comes to me before anything else happens
 
-The best catch was a cryptominer. I traced it in 4 minutes 26 seconds. I closed the main attack in TheHive as a true positive and mapped it to 7 MITRE ATT&CK techniques.
+[Read the full project and watch the demo](https://github.com/abdulsaboor85/SOC-Journey/tree/main/Honeypot_SOC)
 
-Any Wazuh alert at level 10 or higher starts an n8n workflow in 2 seconds. This is how it flows:
+<p align="center">
+  <img src="assets/h-dns.svg" width="100%" alt="A rule that failed, and the fix">
+</p>
 
-```mermaid
-flowchart LR
-    A[Attacker] --> B[Cowrie honeypot]
-    B --> C[Wazuh rules]
-    C -->|level 10 or higher| D[n8n]
-    D --> E[AbuseIPDB and VirusTotal]
-    E --> F[TheHive case]
-    F --> G[Approval email]
-```
+<p align="center">
+  <img src="assets/dns-lab.svg" width="100%" alt="DNS lab: Company PC, Technitium, Pi-hole, Wazuh decoder, rule 100100, SOC alert">
+</p>
 
-[Read the full project](https://github.com/abdulsaboor85/SOC-Journey/tree/main/Honeypot_SOC)
-
-## The lab where my rule failed
-
-I built a small company network on AWS with 3 servers: a private DNS server, Pi-hole blocking 180,000+ domains, and Wazuh. I wrote my own decoder and rule (ID 100100) so a blocked website makes a SOC alert.
-
-Then I opened YouTube, which was blocked, and got no alert. I checked the raw logs and found the reason. My own denylist writes "regex denied" and not "gravity blocked", so my rule never matched. I fixed the decoder to cover all 3 log types and the alerts came.
+- **Technitium DNS** is the private DNS server of the company. It answers "where is this website" for every computer
+- **Pi-hole** is the DNS filter with a blocklist of 180,000+ domains
+- **Wazuh** is the SIEM. It could not read Pi-hole logs alone, so I wrote my own decoder and rule 100100
 
 [See the lab](https://github.com/abdulsaboor85/SOC-Journey/tree/main/Safe_Company_Network_Lab)
 
-## Mini SOAR
+<p align="center">
+  <img src="assets/h-soar.svg" width="100%" alt="Automatic response with a human in the loop">
+</p>
 
-Wazuh sees the attack, VirusTotal checks the IP, TheHive opens a case, and the IP is blocked only after I approve it by email. I tested it with real failed logins on Windows Server 2022 with Sysmon.
+<p align="center">
+  <img src="assets/soar.svg" width="100%" alt="Mini SOAR: Wazuh, n8n, VirusTotal, TheHive, approval, block">
+</p>
+
+- **Wazuh** with **Sysmon** on Windows Server 2022 sees many failed logins
+- **n8n** connects the tools, **VirusTotal** checks the IP, and **TheHive** opens the case
+- The IP is blocked only after I approve it by email
 
 [See the project](https://github.com/abdulsaboor85/SOC-Journey/tree/main/Mini-SOAR)
 
-## Other projects
+<p align="center">
+  <img src="assets/h-iam.svg" width="100%" alt="Who can open what">
+</p>
 
-| Project | What I did |
-|---|---|
-| [IAM lab](https://github.com/abdulsaboor85/SOC-Journey/tree/main/IAM) | 4 machines, Authentik SSO for 3 apps, two factor VPN with FreeRADIUS. I presented it to the Director at NLC |
-| [Wazuh and Sysmon lab](https://github.com/abdulsaboor85/SOC-Journey/tree/main/Wazuh_Report) | Caught encoded PowerShell (T1059.001). My rule 100010 did not fire live, so I chained it to Sysmon rule 61613 with if_sid |
-| [Snort rules](https://github.com/abdulsaboor85/SOC-Journey/tree/main/Snort) | 3 custom rules for ICMP, SSH and HTTP. All 3 raised alerts from Kali |
-| [Wireshark](https://github.com/abdulsaboor85/SOC-Journey/tree/main/wireshark) | Packet capture and traffic analysis |
-| GoPhish lab | Phishing test using only my own accounts, with a report and fixes |
-| RAG research assistant | My final year project. Flask, LangChain, ChromaDB, Gemini and a local model on Ollama |
+<p align="center">
+  <img src="assets/iam.svg" width="100%" alt="IAM lab: Authentik SSO with three apps, and a two factor VPN with FreeRADIUS">
+</p>
 
-## Experience
+- **Active Directory** keeps the users and groups, and **Authentik** gives single sign-on with OAuth2/OIDC and a TOTP code
+- **pfSense** is the firewall and VPN gate, and **FreeRADIUS** checks the password and the 6 digit code separately
 
-**Information Security Intern, National Logistics Corporation (NLC), Jul to Sep 2026**
-I built an IAM lab, a Wazuh and Sysmon lab, a Mini SOAR and a GoPhish test, each with a report mapped to MITRE ATT&CK. I wrote 3 Snort rules. I ran a pen test with Nmap and Metasploit and found 3 critical issues (CVSS 9.8), including the vsftpd backdoor, SQL injection and command injection.
+[See the lab](https://github.com/abdulsaboor85/SOC-Journey/tree/main/IAM)
 
-**SOC Analyst Intern, Tech Hierarchy, Mar 2026**
-I investigated a simulated brute force attack in Wazuh and flagged accounts with more than 5 failed logins. I pulled the decoded command, user and time out of a PowerShell Script Block Logging event, and tested 3 custom Wazuh rules.
+<p align="center">
+  <img src="assets/h-more.svg" width="100%" alt="More labs">
+</p>
 
-## Tools
+<p align="center">
+  <img src="assets/sysmon.svg" width="100%" alt="Wazuh and Sysmon lab with rule 100010 chained to Sysmon rule 61613">
+</p>
 
-| Area | What I use |
-|---|---|
-| Detection and response | Wazuh, Sysmon, Snort, TheHive, n8n, Cowrie |
-| Threat intel | VirusTotal, AbuseIPDB, Shodan, MITRE ATT&CK |
-| Network | pfSense, OpenVPN, Wireshark, Nmap, Pi-hole, Technitium DNS |
-| Identity | Active Directory, Authentik SSO, OAuth2/OIDC, FreeRADIUS, MFA |
-| Systems and cloud | AWS (EC2, VPC, Security Groups), Windows Server 2019/2022, Ubuntu, Kali, Docker |
-| Code | Python, Bash, C++, Flask |
+<p align="center">
+  <img src="assets/pentest.svg" width="100%" alt="Penetration test with Nmap and Metasploit, and three custom Snort rules">
+</p>
 
-## Education
+<p align="center">
+  <img src="assets/gophish.svg" width="100%" alt="GoPhish phishing simulation">
+</p>
 
-BS Computer Science, CUST Islamabad, 2023 to 2027. CGPA 3.35, Dean's Honor Roll three times.
-Google Cybersecurity Professional Certificate. NSCT (HEC Pakistan), 86.5th percentile.
+<p align="center">
+  <img src="assets/rag.svg" width="100%" alt="AI research paper assistant, final year project">
+</p>
 
-## Contact
+[Wazuh lab](https://github.com/abdulsaboor85/SOC-Journey/tree/main/Wazuh_Report) | [Snort lab](https://github.com/abdulsaboor85/SOC-Journey/tree/main/Snort) | [Wireshark analysis](https://github.com/abdulsaboor85/SOC-Journey/tree/main/wireshark)
 
-Email me at abdulsaboor12t@gmail.com or message me on [LinkedIn](https://www.linkedin.com/in/abdul-saboor-082866290/).
+<p align="center">
+  <img src="assets/h-skills.svg" width="100%" alt="What I work with">
+</p>
+
+<p align="center">
+  <img src="assets/skills.svg" width="100%" alt="Skills grouped by area">
+</p>
+
+<p align="center">
+  <img src="assets/h-exp.svg" width="100%" alt="Where I did it">
+</p>
+
+<details>
+<summary><b>Information Security Intern, National Logistics Corporation (NLC), ICT Branch, Jul to Sep 2026</b></summary>
+
+<br>
+
+- Built an IAM lab, a Wazuh and Sysmon lab, a Mini SOAR and a GoPhish test, each with a report mapped to MITRE ATT&CK
+- Wrote 3 custom Snort rules and checked indicators with VirusTotal, AbuseIPDB and Shodan
+- Ran a penetration test with Nmap and Metasploit, and found 3 critical issues (CVSS 9.8)
+- Presented the IAM lab to the Director, and received a Letter of Appreciation
+
+</details>
+
+<details>
+<summary><b>SOC Analyst Intern, Tech Hierarchy, Mar 2026</b></summary>
+
+<br>
+
+- Investigated a simulated brute force attack in Wazuh and built filters for accounts with more than 5 failed logins in a time window
+- Pulled the decoded command, user and time out of a PowerShell Script Block Logging event for the incident report
+- Tested 3 custom Wazuh rules: brute force, suspicious account creation and malicious file drops
+
+</details>
+
+BS Computer Science, CUST Islamabad, 2023 to 2027, CGPA 3.35, Dean's Honor Roll three times. Google Cybersecurity Professional Certificate. NSCT (HEC Pakistan), 86.5th percentile.
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Looking for my first SOC analyst role. abdulsaboor12t@gmail.com">
+</p>

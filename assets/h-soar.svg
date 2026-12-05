@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="84" viewBox="0 0 1000 84" role="img">
+<defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f2140"/><stop offset="1" stop-color="#08101e"/></linearGradient></defs>
+<rect width="1000" height="84" rx="14" fill="url(#hg)"/>
+<rect x=".5" y=".5" width="999" height="83" rx="14" fill="none" stroke="#24406a"/>
+<rect x="0" y="18" width="5" height="48" rx="2.5" fill="#a78bfa"/>
+<text x="34" y="40" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="27" font-weight="700" fill="#eaf1fb">Automatic response with a human in the loop</text>
+<text x="34" y="64" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#8ea4c2">Mini SOAR on AWS.</text>
+</svg>

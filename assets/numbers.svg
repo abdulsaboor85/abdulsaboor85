@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170" role="img">
+<defs>
+<linearGradient id="bgn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08101e"/><stop offset="1" stop-color="#0f2140"/></linearGradient>
+<pattern id="dotsn" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#2a4a78" opacity=".5"/></pattern>
+<radialGradient id="glown" cx=".9" cy=".1" r=".8"><stop offset="0" stop-color="#22d3ee" stop-opacity=".16"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1000" height="170" rx="18" fill="url(#bgn)"/>
+<rect width="1000" height="170" rx="18" fill="url(#dotsn)"/>
+<rect width="1000" height="170" rx="18" fill="url(#glown)"/>
+<rect x=".5" y=".5" width="999" height="169" rx="18" fill="none" stroke="#24406a"/>
+<text x="40" y="84" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#eaf1fb">83</text>
+<text x="40" y="110" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8ea4c2">attacker IPs</text>
+<text x="40" y="128" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8ea4c2">found my honeypot</text>
+<rect x="40" y="144" width="0" height="3" rx="1.5" fill="#fb7185"><animate attributeName="width" from="0" to="56" dur=".8s" begin="0.20s" fill="freeze"/></rect>
+<line x1="210" y1="34" x2="210" y2="136" stroke="#24406a"/>
+<text x="224" y="84" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#eaf1fb">152</text>
+<text x="224" y="110" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8ea4c2">connections</text>
+<text x="224" y="128" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8ea4c2">in one week</text>
+<rect x="224" y="144" width="0" height="3" rx="1.5" fill="#fbbf24"><animate attributeName="width" from="0" to="56" dur=".8s" begin="0.35s" fill="freeze"/></rect>
+<line x1="394" y1="34" x2="394" y2="136" stroke="#24406a"/>
+<text x="408" y="84" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#eaf1fb">2 sec</text>
+<text x="408" y="110" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8ea4c2">from alert to</text>
+<text x="408" y="128" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8ea4c2">n8n workflow</text>
+<rect x="408" y="144" width="0" height="3" rx="1.5" fill="#a78bfa"><animate attributeName="width" from="0" to="56" dur=".8s" begin="0.50s" fill="freeze"/></rect>
+<line x1="578" y1="34" x2="578" y2="136" stroke="#24406a"/>
+<text x="592" y="84" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#eaf1fb">4m 26s</text>
+<text x="592" y="110" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8ea4c2">to trace a</text>
+<text x="592" y="128" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8ea4c2">cryptominer</text>
+<rect x="592" y="144" width="0" height="3" rx="1.5" fill="#22d3ee"><animate attributeName="width" from="0" to="56" dur=".8s" begin="0.65s" fill="freeze"/></rect>
+<line x1="762" y1="34" x2="762" y2="136" stroke="#24406a"/>
+<text x="776" y="84" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#eaf1fb">7</text>
+<text x="776" y="110" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8ea4c2">MITRE ATT&amp;CK</text>
+<text x="776" y="128" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8ea4c2">techniques mapped</text>
+<rect x="776" y="144" width="0" height="3" rx="1.5" fill="#34d399"><animate attributeName="width" from="0" to="56" dur=".8s" begin="0.80s" fill="freeze"/></rect>
+</svg>

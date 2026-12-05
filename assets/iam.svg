@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="657" viewBox="0 0 1000 657" role="img">
+<defs>
+<linearGradient id="bgiam" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08101e"/><stop offset="1" stop-color="#0f2140"/></linearGradient>
+<pattern id="dotsiam" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#2a4a78" opacity=".5"/></pattern>
+<radialGradient id="glowiam" cx=".9" cy=".1" r=".8"><stop offset="0" stop-color="#22d3ee" stop-opacity=".16"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1000" height="657" rx="18" fill="url(#bgiam)"/>
+<rect width="1000" height="657" rx="18" fill="url(#dotsiam)"/>
+<rect width="1000" height="657" rx="18" fill="url(#glowiam)"/>
+<rect x=".5" y=".5" width="999" height="656" rx="18" fill="none" stroke="#24406a"/>
+<text x="32" y="52" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="25" font-weight="700" fill="#eaf1fb">Enterprise identity and access lab</text>
+<text x="32" y="78" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#8ea4c2">Each employee opens only their own department’s app, and the VPN needs two factors.</text>
+<rect x="791" y="34" width="181" height="26" rx="13" fill="none" stroke="#24406a"/><text x="881" y="51" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,Menlo,monospace" font-size="12" fill="#8ea4c2">4 VirtualBox machines</text>
+<text x="32" y="108" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-style="italic" fill="#8ea4c2">Web apps: one login, only my department</text>
+<text x="32" y="392" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-style="italic" fill="#8ea4c2">VPN: the password and the code are checked separately</text>
+<path d="M241.5,237.0 C265.5,237.0 247.5,237.0 271.5,237.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M241.5,237.0 C265.5,237.0 247.5,237.0 271.5,237.0" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#22d3ee" transform="translate(271.5,237.0) rotate(0.0)"/>
+<path d="M485.0,237.0 C524.7,237.0 475.3,155.0 515.0,155.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M485.0,237.0 C524.7,237.0 475.3,155.0 515.0,155.0" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#a78bfa" transform="translate(515.0,155.0) rotate(0.0)"/>
+<path d="M485.0,237.0 C509.0,237.0 491.0,237.0 515.0,237.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M485.0,237.0 C509.0,237.0 491.0,237.0 515.0,237.0" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#a78bfa" transform="translate(515.0,237.0) rotate(0.0)"/>
+<path d="M485.0,237.0 C524.7,237.0 475.3,319.0 515.0,319.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M485.0,237.0 C524.7,237.0 475.3,319.0 515.0,319.0" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#a78bfa" transform="translate(515.0,319.0) rotate(0.0)"/>
+<path d="M241.5,442.0 C265.5,442.0 247.5,442.0 271.5,442.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M241.5,442.0 C265.5,442.0 247.5,442.0 271.5,442.0" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#22d3ee" transform="translate(271.5,442.0) rotate(0.0)"/>
+<path d="M485.0,442.0 C509.0,442.0 491.0,442.0 515.0,442.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M485.0,442.0 C509.0,442.0 491.0,442.0 515.0,442.0" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#fbbf24" transform="translate(515.0,442.0) rotate(0.0)"/>
+<path d="M728.5,442.0 C752.5,442.0 734.5,401.0 758.5,401.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M728.5,442.0 C752.5,442.0 734.5,401.0 758.5,401.0" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#a78bfa" transform="translate(758.5,401.0) rotate(0.0)"/>
+<path d="M728.5,442.0 C752.5,442.0 734.5,483.0 758.5,483.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M728.5,442.0 C752.5,442.0 734.5,483.0 758.5,483.0" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#a78bfa" transform="translate(758.5,483.0) rotate(0.0)"/>
+<rect x="28.0" y="204.0" width="213.5" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="28.0" y="219.0" width="4" height="36" rx="2" fill="#22d3ee"/>
+<rect x="28.0" y="204.0" width="213.5" height="66" rx="11" fill="none" stroke="#22d3ee" stroke-width="2" opacity="1"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="1;0;0" keyTimes="0;0.1;1"/></rect>
+<text x="46.0" y="233.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Employee</text>
+<text x="46.0" y="250.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">opens an app</text>
+<rect x="271.5" y="204.0" width="213.5" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="271.5" y="219.0" width="4" height="36" rx="2" fill="#a78bfa"/>
+<rect x="271.5" y="204.0" width="213.5" height="66" rx="11" fill="none" stroke="#a78bfa" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.1455;0.1515;0.2515;1"/></rect>
+<text x="289.5" y="225.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Authentik</text>
+<text x="289.5" y="242.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">SSO, OAuth2/OIDC</text>
+<text x="289.5" y="257.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">password + TOTP</text>
+<rect x="515.0" y="122.0" width="213.5" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="515.0" y="137.0" width="4" height="36" rx="2" fill="#34d399"/>
+<rect x="515.0" y="122.0" width="213.5" height="66" rx="11" fill="none" stroke="#34d399" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.2970;0.3030;0.4030;1"/></rect>
+<text x="533.0" y="151.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">HR app</text>
+<text x="533.0" y="168.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">HR staff only</text>
+<rect x="515.0" y="204.0" width="213.5" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="515.0" y="219.0" width="4" height="36" rx="2" fill="#34d399"/>
+<rect x="515.0" y="204.0" width="213.5" height="66" rx="11" fill="none" stroke="#34d399" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.2970;0.3030;0.4030;1"/></rect>
+<text x="533.0" y="233.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">IT app</text>
+<text x="533.0" y="250.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">IT staff only</text>
+<rect x="515.0" y="286.0" width="213.5" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="515.0" y="301.0" width="4" height="36" rx="2" fill="#34d399"/>
+<rect x="515.0" y="286.0" width="213.5" height="66" rx="11" fill="none" stroke="#34d399" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.2970;0.3030;0.4030;1"/></rect>
+<text x="533.0" y="315.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Finance app</text>
+<text x="533.0" y="332.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">Finance staff only</text>
+<rect x="28.0" y="409.0" width="213.5" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="28.0" y="424.0" width="4" height="36" rx="2" fill="#22d3ee"/>
+<rect x="28.0" y="409.0" width="213.5" height="66" rx="11" fill="none" stroke="#22d3ee" stroke-width="2" opacity="1"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="1;0;0" keyTimes="0;0.1;1"/></rect>
+<text x="46.0" y="438.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Employee</text>
+<text x="46.0" y="455.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">connects the VPN</text>
+<rect x="271.5" y="409.0" width="213.5" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="271.5" y="424.0" width="4" height="36" rx="2" fill="#fbbf24"/>
+<rect x="271.5" y="409.0" width="213.5" height="66" rx="11" fill="none" stroke="#fbbf24" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.4485;0.4545;0.5545;1"/></rect>
+<text x="289.5" y="438.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">pfSense</text>
+<text x="289.5" y="455.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">firewall and VPN</text>
+<rect x="515.0" y="409.0" width="213.5" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="515.0" y="424.0" width="4" height="36" rx="2" fill="#a78bfa"/>
+<rect x="515.0" y="409.0" width="213.5" height="66" rx="11" fill="none" stroke="#a78bfa" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.6001;0.6061;0.7061;1"/></rect>
+<text x="533.0" y="430.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">FreeRADIUS</text>
+<text x="533.0" y="447.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">splits password</text>
+<text x="533.0" y="462.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">from 6 digit code</text>
+<rect x="758.5" y="368.0" width="213.5" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="758.5" y="383.0" width="4" height="36" rx="2" fill="#22d3ee"/>
+<rect x="758.5" y="368.0" width="213.5" height="66" rx="11" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.7516;0.7576;0.8576;1"/></rect>
+<text x="776.5" y="397.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Active Directory</text>
+<text x="776.5" y="414.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">checks the password</text>
+<rect x="758.5" y="450.0" width="213.5" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="758.5" y="465.0" width="4" height="36" rx="2" fill="#22d3ee"/>
+<rect x="758.5" y="450.0" width="213.5" height="66" rx="11" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.7516;0.7576;0.8576;1"/></rect>
+<text x="776.5" y="479.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">TOTP check</text>
+<text x="776.5" y="496.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">checks the 6 digit code</text>
+<g opacity="0"><circle r="10" fill="#22d3ee" opacity=".22"/><circle r="4.5" fill="#22d3ee"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.0000;0.1515;1" path="M241.5,237.0 C265.5,237.0 247.5,237.0 271.5,237.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.0000;0.0040;0.1475;0.1515;1"/></g>
+<g opacity="0"><circle r="10" fill="#a78bfa" opacity=".22"/><circle r="4.5" fill="#a78bfa"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.1515;0.3030;1" path="M485.0,237.0 C524.7,237.0 475.3,155.0 515.0,155.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1515;0.1555;0.2990;0.3030;1"/></g>
+<g opacity="0"><circle r="10" fill="#a78bfa" opacity=".22"/><circle r="4.5" fill="#a78bfa"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.1515;0.3030;1" path="M485.0,237.0 C509.0,237.0 491.0,237.0 515.0,237.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1515;0.1555;0.2990;0.3030;1"/></g>
+<g opacity="0"><circle r="10" fill="#a78bfa" opacity=".22"/><circle r="4.5" fill="#a78bfa"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.1515;0.3030;1" path="M485.0,237.0 C524.7,237.0 475.3,319.0 515.0,319.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1515;0.1555;0.2990;0.3030;1"/></g>
+<g opacity="0"><circle r="10" fill="#22d3ee" opacity=".22"/><circle r="4.5" fill="#22d3ee"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.3030;0.4545;1" path="M241.5,442.0 C265.5,442.0 247.5,442.0 271.5,442.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3030;0.3070;0.4505;0.4545;1"/></g>
+<g opacity="0"><circle r="10" fill="#fbbf24" opacity=".22"/><circle r="4.5" fill="#fbbf24"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.4545;0.6061;1" path="M485.0,442.0 C509.0,442.0 491.0,442.0 515.0,442.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4545;0.4585;0.6021;0.6061;1"/></g>
+<g opacity="0"><circle r="10" fill="#a78bfa" opacity=".22"/><circle r="4.5" fill="#a78bfa"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.6061;0.7576;1" path="M728.5,442.0 C752.5,442.0 734.5,401.0 758.5,401.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6061;0.6101;0.7536;0.7576;1"/></g>
+<g opacity="0"><circle r="10" fill="#a78bfa" opacity=".22"/><circle r="4.5" fill="#a78bfa"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.6061;0.7576;1" path="M728.5,442.0 C752.5,442.0 734.5,483.0 758.5,483.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6061;0.6101;0.7536;0.7576;1"/></g>
+<line x1="28" y1="532" x2="972" y2="532" stroke="#24406a"/>
+<circle cx="33" cy="552" r="3.5" fill="#22d3ee"/><text x="48" y="556" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#eaf1fb">Machines: pfSense, Windows Server 2019 with Active Directory, Ubuntu and Windows 10.</text>
+<circle cx="33" cy="579" r="3.5" fill="#34d399"/><text x="48" y="583" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#eaf1fb">Authentik protects 3 Flask apps (HR, IT, Finance) with TOTP.</text>
+<circle cx="33" cy="606" r="3.5" fill="#fbbf24"/><text x="48" y="610" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#eaf1fb">The VPN was tested with a real connection. I presented the lab to the Director at NLC.</text>
+</svg>

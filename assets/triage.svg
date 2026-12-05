@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="329" viewBox="0 0 1000 329" role="img">
+<defs>
+<linearGradient id="bgtriage" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08101e"/><stop offset="1" stop-color="#0f2140"/></linearGradient>
+<pattern id="dotstriage" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#2a4a78" opacity=".5"/></pattern>
+<radialGradient id="glowtriage" cx=".9" cy=".1" r=".8"><stop offset="0" stop-color="#22d3ee" stop-opacity=".16"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1000" height="329" rx="18" fill="url(#bgtriage)"/>
+<rect width="1000" height="329" rx="18" fill="url(#dotstriage)"/>
+<rect width="1000" height="329" rx="18" fill="url(#glowtriage)"/>
+<rect x=".5" y=".5" width="999" height="328" rx="18" fill="none" stroke="#24406a"/>
+<text x="32" y="52" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="25" font-weight="700" fill="#eaf1fb">How I work an alert</text>
+<text x="32" y="78" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#8ea4c2">The same steps I used in my honeypot and SOAR projects.</text>
+<rect x="865" y="34" width="107" height="26" rx="13" fill="none" stroke="#24406a"/><text x="918" y="51" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,Menlo,monospace" font-size="12" fill="#8ea4c2">every alert</text>
+<path d="M160.3,155.0 C184.3,155.0 166.3,155.0 190.3,155.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M160.3,155.0 C184.3,155.0 166.3,155.0 190.3,155.0" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#22d3ee" transform="translate(190.3,155.0) rotate(0.0)"/>
+<path d="M322.7,155.0 C346.7,155.0 328.7,155.0 352.7,155.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M322.7,155.0 C346.7,155.0 328.7,155.0 352.7,155.0" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#22d3ee" transform="translate(352.7,155.0) rotate(0.0)"/>
+<path d="M485.0,155.0 C509.0,155.0 491.0,155.0 515.0,155.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M485.0,155.0 C509.0,155.0 491.0,155.0 515.0,155.0" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#a78bfa" transform="translate(515.0,155.0) rotate(0.0)"/>
+<path d="M647.3,155.0 C671.3,155.0 653.3,155.0 677.3,155.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M647.3,155.0 C671.3,155.0 653.3,155.0 677.3,155.0" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#a78bfa" transform="translate(677.3,155.0) rotate(0.0)"/>
+<path d="M809.7,155.0 C833.7,155.0 815.7,155.0 839.7,155.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M809.7,155.0 C833.7,155.0 815.7,155.0 839.7,155.0" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#fbbf24" transform="translate(839.7,155.0) rotate(0.0)"/>
+<rect x="28.0" y="122.0" width="132.3" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="28.0" y="137.0" width="4" height="36" rx="2" fill="#22d3ee"/>
+<rect x="28.0" y="122.0" width="132.3" height="66" rx="11" fill="none" stroke="#22d3ee" stroke-width="2" opacity="1"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="1;0;0" keyTimes="0;0.1;1"/></rect>
+<text x="46.0" y="151.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Alert fires</text>
+<text x="46.0" y="168.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">in Wazuh</text>
+<rect x="190.3" y="122.0" width="132.3" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="190.3" y="137.0" width="4" height="36" rx="2" fill="#22d3ee"/>
+<rect x="190.3" y="122.0" width="132.3" height="66" rx="11" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.1455;0.1515;0.2515;1"/></rect>
+<text x="208.3" y="151.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Read the log</text>
+<text x="208.3" y="168.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">who, what, when</text>
+<rect x="352.7" y="122.0" width="132.3" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="352.7" y="137.0" width="4" height="36" rx="2" fill="#a78bfa"/>
+<rect x="352.7" y="122.0" width="132.3" height="66" rx="11" fill="none" stroke="#a78bfa" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.2970;0.3030;0.4030;1"/></rect>
+<text x="370.7" y="151.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Check the IP</text>
+<text x="370.7" y="168.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">AbuseIPDB</text>
+<rect x="515.0" y="122.0" width="132.3" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="515.0" y="137.0" width="4" height="36" rx="2" fill="#a78bfa"/>
+<rect x="515.0" y="122.0" width="132.3" height="66" rx="11" fill="none" stroke="#a78bfa" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.4485;0.4545;0.5545;1"/></rect>
+<text x="533.0" y="151.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Check the file</text>
+<text x="533.0" y="168.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">hash in VirusTotal</text>
+<rect x="677.3" y="122.0" width="132.3" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="677.3" y="137.0" width="4" height="36" rx="2" fill="#fbbf24"/>
+<rect x="677.3" y="122.0" width="132.3" height="66" rx="11" fill="none" stroke="#fbbf24" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.6001;0.6061;0.7061;1"/></rect>
+<text x="695.3" y="151.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Decide</text>
+<text x="695.3" y="168.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">real attack or not</text>
+<rect x="839.7" y="122.0" width="132.3" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="839.7" y="137.0" width="4" height="36" rx="2" fill="#34d399"/>
+<rect x="839.7" y="122.0" width="132.3" height="66" rx="11" fill="none" stroke="#34d399" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.7516;0.7576;0.8576;1"/></rect>
+<text x="857.7" y="151.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Close it out</text>
+<text x="857.7" y="168.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">TheHive + MITRE</text>
+<g opacity="0"><circle r="10" fill="#22d3ee" opacity=".22"/><circle r="4.5" fill="#22d3ee"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.0000;0.1515;1" path="M160.3,155.0 C184.3,155.0 166.3,155.0 190.3,155.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.0000;0.0040;0.1475;0.1515;1"/></g>
+<g opacity="0"><circle r="10" fill="#22d3ee" opacity=".22"/><circle r="4.5" fill="#22d3ee"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.1515;0.3030;1" path="M322.7,155.0 C346.7,155.0 328.7,155.0 352.7,155.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1515;0.1555;0.2990;0.3030;1"/></g>
+<g opacity="0"><circle r="10" fill="#a78bfa" opacity=".22"/><circle r="4.5" fill="#a78bfa"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.3030;0.4545;1" path="M485.0,155.0 C509.0,155.0 491.0,155.0 515.0,155.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3030;0.3070;0.4505;0.4545;1"/></g>
+<g opacity="0"><circle r="10" fill="#a78bfa" opacity=".22"/><circle r="4.5" fill="#a78bfa"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.4545;0.6061;1" path="M647.3,155.0 C671.3,155.0 653.3,155.0 677.3,155.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4545;0.4585;0.6021;0.6061;1"/></g>
+<g opacity="0"><circle r="10" fill="#fbbf24" opacity=".22"/><circle r="4.5" fill="#fbbf24"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.6061;0.7576;1" path="M809.7,155.0 C833.7,155.0 815.7,155.0 839.7,155.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6061;0.6101;0.7536;0.7576;1"/></g>
+<line x1="28" y1="204" x2="972" y2="204" stroke="#24406a"/>
+<circle cx="33" cy="224" r="3.5" fill="#34d399"/><text x="48" y="228" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#eaf1fb">I never run a suspicious file. I only check its hash.</text>
+<circle cx="33" cy="251" r="3.5" fill="#fb7185"/><text x="48" y="255" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#eaf1fb">True positive: open the case, map it to MITRE ATT&amp;CK, block the IP.</text>
+<circle cx="33" cy="278" r="3.5" fill="#fbbf24"/><text x="48" y="282" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#eaf1fb">False positive: write down why, then tune the rule so it stops.</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="411" viewBox="0 0 1000 411" role="img">
+<defs>
+<linearGradient id="bgsysmon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08101e"/><stop offset="1" stop-color="#0f2140"/></linearGradient>
+<pattern id="dotssysmon" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#2a4a78" opacity=".5"/></pattern>
+<radialGradient id="glowsysmon" cx=".9" cy=".1" r=".8"><stop offset="0" stop-color="#22d3ee" stop-opacity=".16"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1000" height="411" rx="18" fill="url(#bgsysmon)"/>
+<rect width="1000" height="411" rx="18" fill="url(#dotssysmon)"/>
+<rect width="1000" height="411" rx="18" fill="url(#glowsysmon)"/>
+<rect x=".5" y=".5" width="999" height="410" rx="18" fill="none" stroke="#24406a"/>
+<text x="32" y="52" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="25" font-weight="700" fill="#eaf1fb">Wazuh and Sysmon endpoint lab</text>
+<text x="32" y="78" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#8ea4c2">A Windows PC that is watched closely, with detection rules I wrote.</text>
+<rect x="857" y="34" width="115" height="26" rx="13" fill="none" stroke="#24406a"/><text x="915" y="51" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,Menlo,monospace" font-size="12" fill="#8ea4c2">Wazuh 4.14.7</text>
+<path d="M192.8,155.0 C216.8,155.0 198.8,155.0 222.8,155.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M192.8,155.0 C216.8,155.0 198.8,155.0 222.8,155.0" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#22d3ee" transform="translate(222.8,155.0) rotate(0.0)"/>
+<path d="M387.6,155.0 C411.6,155.0 393.6,155.0 417.6,155.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M387.6,155.0 C411.6,155.0 393.6,155.0 417.6,155.0" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#22d3ee" transform="translate(417.6,155.0) rotate(0.0)"/>
+<path d="M582.4,155.0 C606.4,155.0 588.4,155.0 612.4,155.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M582.4,155.0 C606.4,155.0 588.4,155.0 612.4,155.0" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#22d3ee" transform="translate(612.4,155.0) rotate(0.0)"/>
+<path d="M500.0,188.0 C500.0,212.0 500.0,180.0 500.0,204.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M500.0,188.0 C500.0,212.0 500.0,180.0 500.0,204.0" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#22d3ee" transform="translate(500.0,204.0) rotate(90.0)"/>
+<path d="M582.4,237.0 C606.4,237.0 588.4,237.0 612.4,237.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M582.4,237.0 C606.4,237.0 588.4,237.0 612.4,237.0" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#fbbf24" transform="translate(612.4,237.0) rotate(0.0)"/>
+<path d="M777.2,237.0 C801.2,237.0 783.2,237.0 807.2,237.0" fill="none" stroke="#24406a" stroke-width="2"/>
+<path d="M777.2,237.0 C801.2,237.0 783.2,237.0 807.2,237.0" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="5 9" opacity=".6"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M-9,-5.5 L0,0 L-9,5.5 z" fill="#a78bfa" transform="translate(807.2,237.0) rotate(0.0)"/>
+<rect x="28.0" y="122.0" width="164.8" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="28.0" y="137.0" width="4" height="36" rx="2" fill="#22d3ee"/>
+<rect x="28.0" y="122.0" width="164.8" height="66" rx="11" fill="none" stroke="#22d3ee" stroke-width="2" opacity="1"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="1;0;0" keyTimes="0;0.1;1"/></rect>
+<text x="46.0" y="143.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Windows 10</text>
+<text x="46.0" y="160.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">Sysmon records</text>
+<text x="46.0" y="175.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">files and commands</text>
+<rect x="222.8" y="122.0" width="164.8" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="222.8" y="137.0" width="4" height="36" rx="2" fill="#22d3ee"/>
+<rect x="222.8" y="122.0" width="164.8" height="66" rx="11" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.1455;0.1515;0.2515;1"/></rect>
+<text x="240.8" y="151.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Wazuh agent</text>
+<text x="240.8" y="168.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">sends the logs</text>
+<rect x="417.6" y="122.0" width="164.8" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="417.6" y="137.0" width="4" height="36" rx="2" fill="#22d3ee"/>
+<rect x="417.6" y="122.0" width="164.8" height="66" rx="11" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.2970;0.3030;0.4030;1"/></rect>
+<text x="435.6" y="151.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Wazuh server</text>
+<text x="435.6" y="168.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">runs my rules</text>
+<rect x="612.4" y="122.0" width="164.8" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="612.4" y="137.0" width="4" height="36" rx="2" fill="#fb7185"/>
+<rect x="612.4" y="122.0" width="164.8" height="66" rx="11" fill="none" stroke="#fb7185" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.4485;0.4545;0.5545;1"/></rect>
+<text x="630.4" y="143.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">PowerShell alert</text>
+<text x="630.4" y="160.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">encoded command</text>
+<text x="630.4" y="175.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">T1059.001</text>
+<rect x="417.6" y="204.0" width="164.8" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="417.6" y="219.0" width="4" height="36" rx="2" fill="#fbbf24"/>
+<rect x="417.6" y="204.0" width="164.8" height="66" rx="11" fill="none" stroke="#fbbf24" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.4485;0.4545;0.5545;1"/></rect>
+<text x="435.6" y="233.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Sysmon rule 61613</text>
+<text x="435.6" y="250.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">file created</text>
+<rect x="612.4" y="204.0" width="164.8" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="612.4" y="219.0" width="4" height="36" rx="2" fill="#a78bfa"/>
+<rect x="612.4" y="204.0" width="164.8" height="66" rx="11" fill="none" stroke="#a78bfa" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.6001;0.6061;0.7061;1"/></rect>
+<text x="630.4" y="233.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">Rule 100010</text>
+<text x="630.4" y="250.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">chained with if_sid</text>
+<rect x="807.2" y="204.0" width="164.8" height="66" rx="11" fill="#101d33" stroke="#24406a"/>
+<rect x="807.2" y="219.0" width="4" height="36" rx="2" fill="#34d399"/>
+<rect x="807.2" y="204.0" width="164.8" height="66" rx="11" fill="none" stroke="#34d399" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.7516;0.7576;0.8576;1"/></rect>
+<text x="825.2" y="233.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eaf1fb">File alert</text>
+<text x="825.2" y="250.0" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8ea4c2">new file in Downloads</text>
+<g opacity="0"><circle r="10" fill="#22d3ee" opacity=".22"/><circle r="4.5" fill="#22d3ee"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.0000;0.1515;1" path="M192.8,155.0 C216.8,155.0 198.8,155.0 222.8,155.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.0000;0.0040;0.1475;0.1515;1"/></g>
+<g opacity="0"><circle r="10" fill="#22d3ee" opacity=".22"/><circle r="4.5" fill="#22d3ee"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.1515;0.3030;1" path="M387.6,155.0 C411.6,155.0 393.6,155.0 417.6,155.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1515;0.1555;0.2990;0.3030;1"/></g>
+<g opacity="0"><circle r="10" fill="#22d3ee" opacity=".22"/><circle r="4.5" fill="#22d3ee"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.3030;0.4545;1" path="M582.4,155.0 C606.4,155.0 588.4,155.0 612.4,155.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3030;0.3070;0.4505;0.4545;1"/></g>
+<g opacity="0"><circle r="10" fill="#22d3ee" opacity=".22"/><circle r="4.5" fill="#22d3ee"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.3030;0.4545;1" path="M500.0,188.0 C500.0,212.0 500.0,180.0 500.0,204.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3030;0.3070;0.4505;0.4545;1"/></g>
+<g opacity="0"><circle r="10" fill="#fbbf24" opacity=".22"/><circle r="4.5" fill="#fbbf24"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.4545;0.6061;1" path="M582.4,237.0 C606.4,237.0 588.4,237.0 612.4,237.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4545;0.4585;0.6021;0.6061;1"/></g>
+<g opacity="0"><circle r="10" fill="#a78bfa" opacity=".22"/><circle r="4.5" fill="#a78bfa"/><animateMotion dur="6.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.6061;0.7576;1" path="M777.2,237.0 C801.2,237.0 783.2,237.0 807.2,237.0"/><animate attributeName="opacity" dur="6.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6061;0.6101;0.7536;0.7576;1"/></g>
+<line x1="28" y1="286" x2="972" y2="286" stroke="#24406a"/>
+<circle cx="33" cy="306" r="3.5" fill="#fb7185"/><text x="48" y="310" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#eaf1fb">My rule 100010 (new files in Downloads, T1105) worked in the test tool but did not fire live.</text>
+<circle cx="33" cy="333" r="3.5" fill="#fbbf24"/><text x="48" y="337" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#eaf1fb">I chained it to Sysmon rule 61613 with if_sid, so it runs after Sysmon sees the file. Then it fired.</text>
+<circle cx="33" cy="360" r="3.5" fill="#34d399"/><text x="48" y="364" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#eaf1fb">I also filtered 10 risky file types, which cut the false alerts.</text>
+</svg>
